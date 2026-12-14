@@ -933,9 +933,9 @@
           "label": "Project type",
           "placeholder": "Choose the main type",
           "options": {
-            "platform": "Platform / portal",
+            "platform": "Platform / portal / business application",
             "content": "Books, workbooks, learning content",
-            "data": "Databases, corpus structuring",
+            "data": "Databases, integration and automation",
             "training": "Training, coaching, workshop",
             "other": "Other / combined"
           }

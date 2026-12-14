@@ -296,6 +296,7 @@ function validate () {
 }
 
 async function onSubmit () {
+  if (submitting.value) return
   submitState.value = 'idle'
   if (!validate()) return
 

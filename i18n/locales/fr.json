@@ -908,9 +908,9 @@
           "label": "Type de projet",
           "placeholder": "Choisissez le type principal",
           "options": {
-            "platform": "Plateforme / portail",
+            "platform": "Plateforme / portail / application métier",
             "content": "Livres, cahiers, contenus pédagogiques",
-            "data": "Bases de données, structuration de corpus",
+            "data": "Bases de données, intégration et automatisation",
             "training": "Formation, accompagnement, atelier",
             "other": "Autre / combiné"
           }
