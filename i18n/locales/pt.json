@@ -866,9 +866,9 @@
           "label": "Tipo de projeto",
           "placeholder": "Escolha o tipo principal",
           "options": {
-            "platform": "Plataforma / portal",
+            "platform": "Plataforma / portal / aplicação de negócio",
             "content": "Livros, cadernos, conteúdos pedagógicos",
-            "data": "Bases de dados, estruturação de corpora",
+            "data": "Bases de dados, integração e automação",
             "training": "Formação, acompanhamento, oficina",
             "other": "Outro / combinado"
           }
